@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Bee body -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M60,30 C80,30 95,45 95,65 C95,85 80,100 60,100 C40,100 25,85 25,65 C25,45 40,30 60,30 Z" />
+    
+    <!-- Bee stripes -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M35,45 L85,45 L85,50 L35,50 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M35,60 L85,60 L85,65 L35,65 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M35,75 L85,75 L85,80 L35,80 Z" />
+    
+    <!-- Bee wings -->
+    <path
+        android:fillColor="#87CEEB"
+        android:pathData="M20,40 C15,35 10,40 15,50 C20,55 25,50 20,40 Z" />
+    <path
+        android:fillColor="#87CEEB"
+        android:pathData="M100,40 C105,35 110,40 105,50 C100,55 95,50 100,40 Z" />
+    
+    <!-- Bee antennae -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:pathData="M55,25 Q50,20 45,25" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:pathData="M65,25 Q70,20 75,25" />
+
+</vector>

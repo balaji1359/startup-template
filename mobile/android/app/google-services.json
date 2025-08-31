@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "719860870293",
+    "project_id": "beekeeperstarter",
+    "storage_bucket": "beekeeperstarter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719860870293:android:71671cd84720e1e8a83f9c",
+        "android_client_info": {
+          "package_name": "com.beekeeper.starter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "719860870293-chv2e07c0imgk0un2i664p2ogr23mbnh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCQTITKZVRxcep7v4Ff5w68Kl_nZAsjn8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "719860870293-chv2e07c0imgk0un2i664p2ogr23mbnh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,12 @@
+import { createNavigationContainerRef } from '@react-navigation/native';
+
+import { RootStackParamList } from './types';
+
+export const navigationRef = createNavigationContainerRef<RootStackParamList>();
+
+export enum Paths {
+  Landing = 'Landing',
+  SignIn = 'SignIn',
+  SignUp = 'SignUp',
+  Dashboard = 'Dashboard',
+}

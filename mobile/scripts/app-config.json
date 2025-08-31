@@ -1,0 +1,58 @@
+{
+  "templateApp": {
+    "bundleId": "beekeeper.starter",
+    "appName": "beekeeper_mobile", 
+    "displayName": "Beekeeper",
+    "packagePath": "com/beekeeper/starter"
+  },
+  "examples": [
+    {
+      "name": "Example New App",
+      "bundleId": "com.mycompany.mynewapp",
+      "appName": "mynewapp_mobile",
+      "displayName": "My New App",
+      "packagePath": "com/mycompany/mynewapp",
+      "googleServicesPath": "/path/to/your/google-services.json"
+    }
+  ],
+  "filesModified": {
+    "configFiles": [
+      "package.json",
+      "app.json", 
+      "android/app/src/main/AndroidManifest.xml",
+      "android/app/build.gradle",
+      "android/app/src/main/res/values/strings.xml",
+      "src/services/storage.ts"
+    ],
+    "kotlinFiles": [
+      "android/app/src/main/java/com/beekeeper/starter/MainActivity.kt → android/app/src/main/java/{NEW_PACKAGE_PATH}/MainActivity.kt",
+      "android/app/src/main/java/com/beekeeper/starter/MainApplication.kt → android/app/src/main/java/{NEW_PACKAGE_PATH}/MainApplication.kt"
+    ],
+    "optionalFiles": [
+      "android/app/google-services.json",
+      "android/settings.gradle"
+    ]
+  },
+  "replacements": [
+    {
+      "description": "Bundle identifier in all files", 
+      "from": "beekeeper.starter",
+      "to": "{NEW_BUNDLE_ID}"
+    },
+    {
+      "description": "App name in package.json and storage",
+      "from": "beekeeper_mobile", 
+      "to": "{NEW_APP_NAME}"
+    },
+    {
+      "description": "Display name in app.json and strings.xml",
+      "from": "Beekeeper",
+      "to": "{NEW_DISPLAY_NAME}"
+    },
+    {
+      "description": "Package path structure", 
+      "from": "com/beekeeper/starter",
+      "to": "{NEW_PACKAGE_PATH}"
+    }
+  ]
+}
